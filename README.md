@@ -1,16 +1,24 @@
-## Hi there 👋
+# Osvaldo A. Cárdenas
 
-<!--
-**oach-dev/oach-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**oach-dev** · Torreón, México · [oach.dev](https://oach.dev)
 
-Here are some ideas to get you started:
+Estudiante de Ingeniería Electrónica (Control) en Tec Laguna.
+Electrónica, control y software libre.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## En qué ando
+
+- Robótica y firmware embebido (C++, Arduino)
+- Control y electrónica
+- Software libre
+
+## Proyectos
+
+| Proyecto | Descripción |
+| --- | --- |
+| [nano-sumo-bot](https://codeberg.org/oach-dev/nano-sumo-bot) | Firmware de un robot de sumo sobre Arduino Nano, en C++ |
+
+## Dónde encontrarme
+
+- Web: [oach.dev](https://oach.dev)
+- Codeberg: [oach-dev](https://codeberg.org/oach-dev)
+- GitHub: [oach-dev](https://github.com/oach-dev)
