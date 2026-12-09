@@ -1,24 +1,53 @@
-# Osvaldo A. Cárdenas
+<div align="center">
 
-Estudiante de Ingeniería Electrónica (Control) en Tec Laguna.
-Electrónica, control y software libre.
+![oach-dev](assets/banner.svg)
 
-Torreón, México · [oach.dev](https://oach.dev) · [Codeberg](https://codeberg.org/oach-dev) · [GitHub](https://github.com/oach-dev)
+[oach.dev](https://oach.dev) · [Codeberg](https://codeberg.org/oach-dev) · [GitHub](https://github.com/oach-dev)
 
-## En qué trabajo
+</div>
 
-- Firmware embebido y robótica
-- Electrónica y sistemas de control
-- Software libre y herramientas simples
+![](assets/divider.svg)
+
+## Sobre mí
+
+```
+╭─ whoami ──────────────────────────────╮
+│ nombre     Osvaldo A. Cárdenas        │
+│ usuario    oach-dev                   │
+│ ubicación  Torreón, México            │
+│ estudia    Ing. Electrónica (Control) │
+│ escuela    Tec Laguna                 │
+│ sistema    Arch Linux                 │
+╰───────────────────────────────────────╯
+```
+
+## Intereses
+
+```
+╭─ intereses ────────╮
+│ 01  robótica       │
+│ 02  control        │
+│ 03  embebidos      │
+│ 04  software libre │
+╰────────────────────╯
+```
 
 ## Proyectos
 
-| Proyecto | Descripción |
-| --- | --- |
-| [nano-sumo-bot](https://codeberg.org/oach-dev/nano-sumo-bot) | Firmware de un robot de sumo sobre Arduino Nano (C++), verificado 1:1 contra el hardware |
+| Proyecto | Descripción | Stack |
+| --- | --- | --- |
+| [nano-sumo-bot](https://codeberg.org/oach-dev/nano-sumo-bot) | Firmware de un robot de sumo sobre Arduino Nano, verificado 1:1 contra el hardware | C++ · Arduino |
 
 ## Herramientas
 
-C++ · Arduino · Python · Git · Linux (Arch)
+```
+╭─ stack ────────────────────╮
+│ lenguajes     C++ · Python │
+│ plataformas   Arduino      │
+│ herramientas  Git · Linux  │
+╰────────────────────────────╯
+```
 
-El código vive principalmente en Codeberg; GitHub es espejo.
+![](assets/divider.svg)
+
+<sub>El código vive en Codeberg; GitHub es espejo.</sub>
