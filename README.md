@@ -1,19 +1,19 @@
 <div align="center">
 
-![Banner](https://capsule-render.vercel.app/api?type=waving&color=0:1f6feb,100:2185D0&height=170&section=header&text=Osvaldo%20A.%20C%C3%A1rdenas&fontSize=42&fontColor=ffffff&animation=fadeIn)
-
-[![Typing](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=2185D0&width=520&lines=Electr%C3%B3nica;Control;Rob%C3%B3tica+y+firmware;Software+libre)](https://oach.dev)
+![Banner](assets/banner.svg)
 
 **oach-dev** · Torreón, México · [oach.dev](https://oach.dev)
 
 > Estudiante de Ingeniería Electrónica (Control) en Tec Laguna.
 > Electrónica, control y software libre.
 
-[![Web](https://img.shields.io/badge/Web-oach.dev-1f6feb?style=for-the-badge)](https://oach.dev)
-[![Codeberg](https://img.shields.io/badge/Codeberg-oach--dev-2185D0?style=for-the-badge&logo=codeberg&logoColor=white)](https://codeberg.org/oach-dev)
-[![GitHub](https://img.shields.io/badge/GitHub-oach--dev-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/oach-dev)
-![Estado](https://img.shields.io/badge/Estado-Estudiando-success?style=for-the-badge)
-![Ubicación](https://img.shields.io/badge/Torre%C3%B3n-M%C3%A9xico-informational?style=for-the-badge)
+[![Web](https://img.shields.io/badge/Web-oach.dev-89b4fa?style=flat-square&labelColor=313244)](https://oach.dev)
+[![Codeberg](https://img.shields.io/badge/Codeberg-oach--dev-74c7ec?style=flat-square&labelColor=313244&logo=codeberg&logoColor=cdd6f4)](https://codeberg.org/oach-dev)
+[![GitHub](https://img.shields.io/badge/GitHub-oach--dev-b4befe?style=flat-square&labelColor=313244&logo=github&logoColor=cdd6f4)](https://github.com/oach-dev)
+![Estado](https://img.shields.io/badge/Estado-Estudiando-a6e3a1?style=flat-square&labelColor=313244)
+![Ubicación](https://img.shields.io/badge/Torre%C3%B3n-M%C3%A9xico-fab387?style=flat-square&labelColor=313244)
+
+![](assets/divider.svg)
 
 </div>
 
@@ -33,18 +33,14 @@
 
 ## Tecnologías
 
-**Lenguajes y plataformas**
+![C++](https://img.shields.io/badge/C%2B%2B-firmware-89b4fa?style=flat-square&labelColor=313244&logo=cplusplus&logoColor=cdd6f4)
+![Arduino](https://img.shields.io/badge/Arduino-embebidos-94e2d5?style=flat-square&labelColor=313244&logo=arduino&logoColor=cdd6f4)
+![Python](https://img.shields.io/badge/Python-herramientas-f9e2af?style=flat-square&labelColor=313244&logo=python&logoColor=cdd6f4)
 
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Arduino](https://img.shields.io/badge/Arduino-00878F?style=for-the-badge&logo=arduino&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-
-**Herramientas**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Arch Linux](https://img.shields.io/badge/Arch_Linux-1793D1?style=for-the-badge&logo=archlinux&logoColor=white)
-![Codeberg](https://img.shields.io/badge/Codeberg-2185D0?style=for-the-badge&logo=codeberg&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Git](https://img.shields.io/badge/Git-versiones-fab387?style=flat-square&labelColor=313244&logo=git&logoColor=cdd6f4)
+![Arch Linux](https://img.shields.io/badge/Arch_Linux-mi_sistema-74c7ec?style=flat-square&labelColor=313244&logo=archlinux&logoColor=cdd6f4)
+![Codeberg](https://img.shields.io/badge/Codeberg-principal-cba6f7?style=flat-square&labelColor=313244&logo=codeberg&logoColor=cdd6f4)
+![GitHub](https://img.shields.io/badge/GitHub-espejo-b4befe?style=flat-square&labelColor=313244&logo=github&logoColor=cdd6f4)
 
 </div>
 
@@ -71,6 +67,16 @@
 
 </div>
 
+<div align="center">
+
+## Actividad en GitHub
+
+[![Seguidores](https://img.shields.io/github/followers/oach-dev?style=flat-square&logo=github&label=Seguidores&labelColor=313244&color=cba6f7&logoColor=cdd6f4)](https://github.com/oach-dev?tab=followers)
+
+[![Rachas](https://github-readme-streak-stats.herokuapp.com/?user=oach-dev&background=1e1e2e&stroke=45475a&ring=cba6f7&fire=fab387&currStreakNum=cdd6f4&sideNums=cdd6f4&currStreakLabel=cba6f7&sideLabels=89b4fa&dates=a6adc8&hide_border=true)](https://github.com/oach-dev)
+
+</div>
+
 ## Contacto
 
 - Web: [oach.dev](https://oach.dev)
@@ -79,15 +85,6 @@
 
 <div align="center">
 
-## Actividad en GitHub
-
-[![Seguidores](https://img.shields.io/github/followers/oach-dev?style=for-the-badge&logo=github&label=Seguidores)](https://github.com/oach-dev?tab=followers)
-
-[![Rachas](https://github-readme-streak-stats.herokuapp.com/?user=oach-dev&theme=tokyonight&hide_border=true)](https://github.com/oach-dev)
-
-</div>
-<div align="center">
-
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:2185D0,100:1f6feb&height=100&section=footer)
+![](assets/divider.svg)
 
 </div>
