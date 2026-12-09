@@ -1,36 +1,19 @@
 <div align="center">
 
-![oach-dev](assets/banner.svg)
-
-[oach.dev](https://oach.dev) · [Codeberg](https://codeberg.org/oach-dev) · [GitHub](https://github.com/oach-dev)
+![Osvaldo A. Cárdenas](assets/banner.svg)
 
 </div>
 
-![](assets/divider.svg)
+Estudiante de Ingeniería Electrónica (Control) en Tec Laguna.
+Construyo firmware, robots y herramientas simples con software libre.
 
-## Sobre mí
+[Web](https://oach.dev) · [Codeberg](https://codeberg.org/oach-dev) · [GitHub](https://github.com/oach-dev)
 
-```
-╭─ whoami ──────────────────────────────╮
-│ nombre     Osvaldo A. Cárdenas        │
-│ usuario    oach-dev                   │
-│ ubicación  Torreón, México            │
-│ estudia    Ing. Electrónica (Control) │
-│ escuela    Tec Laguna                 │
-│ sistema    Arch Linux                 │
-╰───────────────────────────────────────╯
-```
+## Enfoque
 
-## Intereses
-
-```
-╭─ intereses ────────╮
-│ 01  robótica       │
-│ 02  control        │
-│ 03  embebidos      │
-│ 04  software libre │
-╰────────────────────╯
-```
+- **Robótica y embebidos:** firmware eficiente sobre microcontroladores
+- **Control:** teoría y práctica de sistemas de control
+- **Software libre:** herramientas abiertas, simples y bien documentadas
 
 ## Proyectos
 
@@ -40,14 +23,8 @@
 
 ## Herramientas
 
-```
-╭─ stack ────────────────────╮
-│ lenguajes     C++ · Python │
-│ plataformas   Arduino      │
-│ herramientas  Git · Linux  │
-╰────────────────────────────╯
-```
+`C++` `Arduino` `Python` `Git` `Linux`
 
-![](assets/divider.svg)
+---
 
 <sub>El código vive en Codeberg; GitHub es espejo.</sub>
