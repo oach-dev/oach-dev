@@ -1,30 +1,57 @@
 <div align="center">
 
-![Osvaldo A. Cárdenas](assets/banner.svg)
+<br>
+
+# Osvaldo A. Cárdenas
+
+<sub>E L E C T R Ó N I C A &ensp;·&ensp; C O N T R O L &ensp;·&ensp; S O F T W A R E &nbsp; L I B R E</sub>
+
+<br>
+
+Estudiante de Ingeniería Electrónica en Tec Laguna<br>
+Torreón, México
+
+<br>
+
+[![Web](https://img.shields.io/badge/Web-oach.dev-89b4fa?style=flat-square&labelColor=313244)](https://oach.dev)
+[![Codeberg](https://img.shields.io/badge/Codeberg-oach--dev-74c7ec?style=flat-square&labelColor=313244&logo=codeberg&logoColor=cdd6f4)](https://codeberg.org/oach-dev)
+[![GitHub](https://img.shields.io/badge/GitHub-oach--dev-b4befe?style=flat-square&labelColor=313244&logo=github&logoColor=cdd6f4)](https://github.com/oach-dev)
+
+<br>
+
+· &ensp; · &ensp; ·
+
+<br>
+
+### Enfoque
+
+Robótica y embebidos &ensp;·&ensp; Control &ensp;·&ensp; Software libre
+
+<br>
+
+### Tecnologías
+
+![C++](https://img.shields.io/badge/C++-C%2B%2B-89b4fa?style=flat-square&labelColor=313244&logo=cplusplus&logoColor=cdd6f4)
+![Arduino](https://img.shields.io/badge/Arduino-Arduino-94e2d5?style=flat-square&labelColor=313244&logo=arduino&logoColor=cdd6f4)
+![Python](https://img.shields.io/badge/Python-Python-f9e2af?style=flat-square&labelColor=313244&logo=python&logoColor=cdd6f4)
+![Git](https://img.shields.io/badge/Git-Git-fab387?style=flat-square&labelColor=313244&logo=git&logoColor=cdd6f4)
+![Linux](https://img.shields.io/badge/Linux-Linux-cba6f7?style=flat-square&labelColor=313244&logo=linux&logoColor=cdd6f4)
+
+<br>
+
+### Proyecto destacado
+
+**[nano-sumo-bot](https://codeberg.org/oach-dev/nano-sumo-bot)**<br>
+<sub>Firmware de un robot de sumo sobre Arduino Nano &ensp;·&ensp; C++ &ensp;·&ensp; Arduino</sub>
+
+<br>
+
+· &ensp; · &ensp; ·
+
+<br>
+
+<sub><i>Hacer una cosa y hacerla bien.</i></sub>
+
+<br>
 
 </div>
-
-Estudiante de Ingeniería Electrónica (Control) en Tec Laguna.
-Construyo firmware, robots y herramientas simples con software libre.
-
-[Web](https://oach.dev) · [Codeberg](https://codeberg.org/oach-dev) · [GitHub](https://github.com/oach-dev)
-
-## Enfoque
-
-- **Robótica y embebidos:** firmware eficiente sobre microcontroladores
-- **Control:** teoría y práctica de sistemas de control
-- **Software libre:** herramientas abiertas, simples y bien documentadas
-
-## Proyectos
-
-| Proyecto | Descripción | Stack |
-| --- | --- | --- |
-| [nano-sumo-bot](https://codeberg.org/oach-dev/nano-sumo-bot) | Firmware de un robot de sumo sobre Arduino Nano, verificado 1:1 contra el hardware | C++ · Arduino |
-
-## Herramientas
-
-`C++` `Arduino` `Python` `Git` `Linux`
-
----
-
-<sub>El código vive en Codeberg; GitHub es espejo.</sub>
