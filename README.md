@@ -45,7 +45,8 @@
 - Codeberg: [codeberg.org/oach-dev](https://codeberg.org/oach-dev)
 - GitHub: [github.com/oach-dev](https://github.com/oach-dev)
 
-## Estadísticas de GitHub
+## Actividad en GitHub
 
-[![Estadísticas](https://github-readme-stats.vercel.app/api?username=oach-dev&show_icons=true&theme=tokyonight&hide_border=true)](https://github.com/oach-dev)
-[![Lenguajes](https://github-readme-stats.vercel.app/api/top-langs/?username=oach-dev&layout=compact&theme=tokyonight&hide_border=true)](https://github.com/oach-dev)
+[![Seguidores](https://img.shields.io/github/followers/oach-dev?style=for-the-badge&logo=github&label=Seguidores)](https://github.com/oach-dev?tab=followers)
+
+[![Rachas](https://github-readme-streak-stats.herokuapp.com/?user=oach-dev&theme=tokyonight&hide_border=true)](https://github.com/oach-dev)
